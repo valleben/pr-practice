@@ -3,6 +3,7 @@
 ### see both terminals flow:
  - [git-pr-practice-valleben-owner-visuality](git-pr-practice-valleben-owner-visuality.md)
  - [git-pr-practice-vbforge-contributor-visuality](git-pr-practice-vbforge-contributor-visuality.md)
+ - [git-pr-sync-fork-note](git-pr-sync-fork-note.md)
 
 ## 1. Goal
 
